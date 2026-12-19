@@ -37,18 +37,35 @@ img{max-width:100%}
 .pill:hover{transform:translateY(-2px)}.pill{transition:transform .15s}
 @media (prefers-reduced-motion: reduce){.splash,.pill{transition:none}.splash:hover,.pill:hover{transform:none}}
 @media (max-width:860px){.duas{grid-template-columns:minmax(0,1fr)!important}.esconde{display:none!important}.azulejos{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+.so-mob{display:none!important}
+@media (max-width:860px){.so-desk{display:none!important}.so-mob{display:block!important}.topo{position:sticky;top:0;z-index:50;flex-wrap:nowrap!important;padding-top:10px!important;padding-bottom:10px!important;background:#F3E6CC!important}.marca-dn{font-family:Zaias,sans-serif;font-size:46px;line-height:1;color:#A30000;text-decoration:none}.menu-mob summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:52px;height:52px;box-sizing:border-box;border:2.5px solid #01295F;border-radius:50%;color:#01295F}.menu-mob summary::-webkit-details-marker{display:none}.menu-mob summary:focus-visible{outline:3px solid #E8871E;outline-offset:3px}.menu-mob[open] summary{background:#01295F;color:#F3E6CC}.menu-mob[open] .ico-abre,.menu-mob:not([open]) .ico-fecha{display:none}.menu-painel{position:absolute;left:0;right:0;top:100%;display:flex;flex-direction:column;gap:10px;padding:16px clamp(20px,4vw,56px) 22px;background:#F3E6CC;border-bottom:3px solid #01295F;box-shadow:0 16px 24px rgba(20,14,8,.18)}.menu-painel a{display:flex!important;align-items:center;min-height:52px;box-sizing:border-box}.menu-mob[open] .menu-painel{animation:menu-desce .3s ease-out}section[id]{scroll-margin-top:80px}}
+@keyframes menu-desce{from{clip-path:inset(0 0 100% 0);opacity:.5}to{clip-path:inset(0 0 0 0);opacity:1}}
+@media (prefers-reduced-motion: reduce){.menu-mob[open] .menu-painel{animation:none}}
+@media (max-width:860px){.voltar-wrap{flex-basis:100%;display:flex!important;justify-content:center;padding:6px 0 14px}.voltar-topo{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;box-sizing:border-box;border:2.5px solid #F0F600;border-radius:999px;color:#F0F600;text-decoration:none;font-family:'Fira Sans',sans-serif;font-weight:700;font-size:15px;letter-spacing:.05em}.duas.duas-2{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important}.tira{width:74%;margin-left:auto!important;margin-right:auto!important}.encanto-bloco{display:flex!important;flex-direction:column}.encanto-poster{order:2}.sobre-texto{padding-top:54px}.foto-card{padding:26px 22px 24px!important}.foto-card p{margin-top:14px!important}.foto-colagem{aspect-ratio:4 / 5!important;margin:0 -8px}.fh1{left:0!important;top:2%!important;width:56%!important}.fh2{left:46%!important;top:0!important;width:54%!important}.fh3{left:12%!important;top:53%!important;width:72%!important}.fs1{left:-3%!important;top:40%!important;width:20%!important}.fs2{left:79%!important;top:76%!important;width:20%!important}.xis-col{min-height:420px!important}.xis-titulo,.xis-texto{margin-left:46%!important}.xis-texto{max-width:none!important}.xb{left:0!important;top:36%!important;width:34%!important}.xm{left:60%!important;top:64%!important;width:28%!important}.xg{left:20%!important;top:74%!important;width:25%!important}}
+@media (max-width:860px) and (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
 <div style="min-width: 320px; background: #F3E6CC">
-<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px max(clamp(20px, 4vw, 56px), calc((100% - 1320px) / 2)); border-bottom: 3px solid #01295F; background: #F3E6CC">
-<a href="index.html" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; text-decoration: none"><span style="font-family: Zaias, sans-serif; font-size: 42px; line-height: 1; color: #A30000">Deborah Novaes</span><span style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .06em; color: #256D1B">DESIGN GRÁFICO</span></a>
-<nav aria-label="Navegação" style="display: flex; flex-wrap: wrap; gap: 8px">
+<div id="topo"></div>
+<header class="topo" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px max(clamp(20px, 4vw, 56px), calc((100% - 1320px) / 2)); border-bottom: 3px solid #01295F; background: #F3E6CC">
+<a class="so-mob marca-dn" href="index.html" aria-label="Deborah Novaes, início">DN</a>
+<a class="so-desk" href="index.html" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; text-decoration: none"><span style="font-family: Zaias, sans-serif; font-size: 42px; line-height: 1; color: #A30000">Deborah Novaes</span><span style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .06em; color: #256D1B">DESIGN GRÁFICO</span></a>
+<nav class="so-desk" aria-label="Navegação" style="display: flex; flex-wrap: wrap; gap: 8px">
 <a class="pill" href="index.html" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px">← TODOS OS PROJETOS</a>
 <a class="pill" href="manualidades.html" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px">MANUALIDADES</a>
 <a class="pill" href="fotinhas.html" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px">FOTINHAS</a>
 <a class="pill" href="https://wa.me/5562993021803" target="_blank" rel="noopener" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px; background: #01295F; color: #F3E6CC">FALE COMIGO</a>
 </nav>
+<details class="so-mob menu-mob">
+<summary aria-label="Menu"><svg class="ico-abre" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="ico-fecha" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<nav class="menu-painel" aria-label="Navegação">
+<a class="pill" href="index.html" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px">← TODOS OS PROJETOS</a>
+<a class="pill" href="manualidades.html" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px">MANUALIDADES</a>
+<a class="pill" href="fotinhas.html" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px">FOTINHAS</a>
+<a class="pill" href="https://wa.me/5562993021803" target="_blank" rel="noopener" style="font-family: 'Fira Sans', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: .05em; text-decoration: none; padding: 13px 16px; border: 2.5px solid #01295F; border-radius: 999px; background: #01295F; color: #F3E6CC">FALE COMIGO</a>
+</nav>
+</details>
 </header>
 
 <section class="grao" style="position: relative; overflow: hidden; background-color: #A30000; color: #F3E6CC; padding: clamp(48px, 6vw, 88px) clamp(20px, 4vw, 56px)">
@@ -167,6 +184,7 @@ img{max-width:100%}
 </div>
 </section>
 <footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 20px clamp(20px, 4vw, 56px); border-top: 2px solid rgba(243,230,204,.35); font-size: 14px; color: #F0F600">
+<div class="so-mob voltar-wrap"><a class="voltar-topo" href="#topo">VOLTAR AO TOPO <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></a></div>
 <span>Deborah Novaes · Design gráfico · 2026</span>
 <span>Títulos na Zaias, fonte que criei a partir da letra do meu pai.</span>
 </footer>
