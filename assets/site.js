@@ -39,3 +39,17 @@
     }
   });
 })();
+
+/* Menu do celular: fecha ao escolher um link, ao tocar fora ou com Esc. */
+(function () {
+  function abertos() { return document.querySelectorAll('details.menu-mob[open]'); }
+  document.addEventListener('click', function (e) {
+    abertos().forEach(function (d) {
+      if (!d.contains(e.target) || (e.target.closest && e.target.closest('.menu-painel a'))) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    abertos().forEach(function (d) { d.open = false; var s = d.querySelector('summary'); if (s) s.focus(); });
+  });
+})();
